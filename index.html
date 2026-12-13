@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive static HTML5 and CSS3 recreation of the Google Search homepage UI.">
+  <title>Google</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="header-nav" aria-label="Primary">
+      <a class="header-link" href="#_">Gmail</a>
+      <a class="header-link" href="#_">Images</a>
+      <button type="button" class="apps-btn" aria-label="Google apps">
+        <svg class="apps-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6,8c1.1,0 2,-0.9 2,-2s-0.9,-2 -2,-2 -2,0.9 -2,2 0.9,2 2,2zM12,20c1.1,0 2,-0.9 2,-2s-0.9,-2 -2,-2 -2,0.9 -2,2 0.9,2 2,2zM6,20c1.1,0 2,-0.9 2,-2s-0.9,-2 -2,-2 -2,0.9 -2,2 0.9,2 2,2zM6,14c1.1,0 2,-0.9 2,-2s-0.9,-2 -2,-2 -2,0.9 -2,2 0.9,2 2,2zM12,14c1.1,0 2,-0.9 2,-2s-0.9,-2 -2,-2 -2,0.9 -2,2 0.9,2 2,2zM16,6c0,1.1 0.9,2 2,2s2,-0.9 2,-2 -0.9,-2 -2,-2 -2,0.9 -2,2zM12,8c1.1,0 2,-0.9 2,-2s-0.9,-2 -2,-2 -2,0.9 -2,2 0.9,2 2,2zM18,14c1.1,0 2,-0.9 2,-2s-0.9,-2 -2,-2 -2,0.9 -2,2 0.9,2 2,2zM18,20c1.1,0 2,-0.9 2,-2s-0.9,-2 -2,-2 -2,0.9 -2,2 0.9,2 2,2z" fill="currentColor" />
+        </svg>
+      </button>
+      <a class="sign-in-btn" href="#_">Sign in</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="main-content">
+    <h1 class="logo-heading">
+      <span class="visually-hidden">Google</span>
+      <svg class="google-logo" viewBox="0 0 272 92" width="272" height="92" aria-hidden="true">
+        <!-- G (#4285F4) -->
+        <path fill="#4285F4" d="M64.7,32H33v9h21.9c-1.8,9.9-10.3,17.5-21.9,17.5c-12.4,0-22.5-10.1-22.5-22.5S20.6,13.5,33,13.5c6.4,0,12.2,2.7,16.3,7l6.9-6.9C50.4,7.7,42.2,4,33,4C15.3,4,1,18.3,1,36s14.3,32,32,32c18.5,0,32-13,32-31.3C65,35.1,64.9,33.5,64.7,32z" />
+        <!-- First o (#EA4335) -->
+        <path fill="#EA4335" fill-rule="evenodd" d="M92,24c12.2,0,22,9.8,22,22s-9.8,22-22,22s-22-9.8-22-22S79.8,24,92,24z M92,32.8c-6.8,0-12.4,5.9-12.4,13.2s5.6,13.2,12.4,13.2s12.4-5.9,12.4-13.2S98.8,32.8,92,32.8z" />
+        <!-- Second o (#FBBC05) -->
+        <path fill="#FBBC05" fill-rule="evenodd" d="M140,24c12.2,0,22,9.8,22,22s-9.8,22-22,22s-22-9.8-22-22S127.8,24,140,24z M140,32.8c-6.8,0-12.4,5.9-12.4,13.2s5.6,13.2,12.4,13.2s12.4-5.9,12.4-13.2S146.8,32.8,140,32.8z" />
+        <!-- g (#4285F4) -->
+        <path fill="#4285F4" fill-rule="evenodd" d="M199.3,25.5v3.3c-3.1-3-7.6-4.8-12.5-4.8c-11.8,0-20.8,9.8-20.8,22s9,22,20.8,22c4.9,0,9.4-1.8,12.5-4.9v3c0,8.4-4.7,13.5-12.5,13.5c-6.1,0-10.7-3.4-12.6-8l-8.4,3.5c2.9,7.7,10.5,13.3,21,13.3c12.4,0,21.7-7.7,21.7-24.2V25.5H199.3z M187.5,59.2c-6.6,0-11.9-5.8-11.9-13.2c0-7.4,5.3-13.2,11.9-13.2c6.7,0,12,5.8,12,13.2C199.5,53.4,194.2,59.2,187.5,59.2z" />
+        <!-- l (#34A853) -->
+        <path fill="#34A853" d="M214.5,4h9.5v64h-9.5V4z" />
+        <!-- e (#EA4335) -->
+        <path fill="#EA4335" d="M261.2,54.8c-2.6,2.8-6.1,4.4-10.4,4.4c-5.9,0-10.4-3.3-12-8.2l31.4-13l-1-2.5c-2.4-6.9-9.1-11.5-18.1-11.5c-11.9,0-21.1,9.5-21.1,22c0,12.4,9.2,22,21.5,22c9.5,0,15.4-4.7,18.2-8.8L261.2,54.8z M251,32.6c4.1,0,7.5,2.1,8.8,5.1l-21.1,8.7C238.5,38.1,244.4,32.6,251,32.6z" />
+      </svg>
+    </h1>
+
+    <div class="search-section" role="search" aria-label="Google Search">
+      <div class="search-bar">
+        <span class="search-icon-wrap" aria-hidden="true">
+          <svg class="search-icon" viewBox="0 0 24 24">
+            <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="currentColor" />
+          </svg>
+        </span>
+
+        <label for="search-input" class="visually-hidden">Search Google</label>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          name="q"
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="none"
+          spellcheck="false"
+        >
+
+        <div class="search-tools">
+          <button type="button" class="tool-btn" aria-label="Search by voice">
+            <svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="m12 15c1.66 0 3-1.31 3-2.97v-7.02c0-1.66-1.34-3.01-3-3.01s-3 1.34-3 3.01v7.02c0 1.66 1.34 2.97 3 2.97z" />
+              <path fill="#34A853" d="m11 18.08h2v3.92h-2z" />
+              <path fill="#FBBC05" d="m7.05 16.87c-1.27-1.33-2.05-2.83-2.05-4.87h2c0 1.45 0.56 2.42 1.47 3.38v0.32l-1.15 1.18z" />
+              <path fill="#EA4335" d="m12 16.93a4.97 5.25 0 0 1 -3.54 -1.55l-1.41 1.49c1.26 1.34 3.02 2.13 4.95 2.13 3.87 0 6.99-2.92 6.99-7h-1.99c0 2.92-2.24 4.93-5 4.93z" />
+            </svg>
+          </button>
+
+          <button type="button" class="tool-btn" aria-label="Search by image">
+            <svg class="tool-icon" viewBox="0 0 192 192" aria-hidden="true">
+              <rect fill="none" width="192" height="192" />
+              <circle fill="#4285F4" cx="96" cy="104.15" r="28" />
+              <path fill="#EA4335" d="M160,72v40.15V136c0,1.69-0.34,3.29-0.82,4.82v0v0c-1.57,4.92-5.43,8.78-10.35,10.35h0v0c-1.53,0.49-3.13,0.82-4.82,0.82H66l16,16h50h12c4.42,0,8.63-0.9,12.46-2.51c3.83-1.62,7.28-3.96,10.17-6.86c1.45-1.45,2.76-3.03,3.91-4.74c2.3-3.4,3.96-7.28,4.81-11.44C175.77,140.48,176,138.27,176,136V88L160,72z" />
+              <path fill="#4285F4" d="M32,72c0-8.84,7.16-16,16-16h19.52c1.14,0,2.24-0.24,3.25-0.68l7.46-11.19C79.71,41.89,82.22,40,85,40h22c2.78,0,5.29,1.89,6.77,4.13l7.46,11.19c1.01,0.44,2.11,0.68,3.25,0.68H144c8.84,0,16,7.16,16,16h16c0-17.67-14.33-32-32-32h-16l-8-12c-2.97-4.46-7.98-7.14-13.34-7.14H85.34c-5.36,0-10.37,2.68-13.34,7.14l-8,12H48c-17.67,0-32,14.33-32,32v28l16,16V72z" />
+              <path fill="#34A853" d="M144,152c8.84,0,16-7.16,16-16h16c0,17.67-14.33,32-32,32h-20l-16-16H144z" />
+              <path fill="#FBBC05" d="M32,136V72l-16,16v48c0,17.67,14.33,32,32,32h28l-16-16H48C39.16,152,32,144.84,32,136z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="search-actions">
+        <button type="button" class="action-btn">Google Search</button>
+        <button type="button" class="action-btn">I'm Feeling Lucky</button>
+      </div>
+    </div>
+
+    <div class="language-bar">
+      <span>Google offered in:</span>
+      <ul class="language-list">
+        <li><a href="#_" lang="hi">हिन्दी</a></li>
+        <li><a href="#_" lang="bn">বাংলা</a></li>
+        <li><a href="#_" lang="te">తెలుగు</a></li>
+        <li><a href="#_" lang="mr">मराठी</a></li>
+        <li><a href="#_" lang="ta">தமிழ்</a></li>
+        <li><a href="#_" lang="gu">ગુજરાતી</a></li>
+        <li><a href="#_" lang="kn">ಕನ್ನಡ</a></li>
+        <li><a href="#_" lang="ml">മലയാളം</a></li>
+        <li><a href="#_" lang="pa">ਪੰਜਾਬੀ</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-region">India</div>
+    <nav class="footer-nav" aria-label="Footer">
+      <ul class="footer-group">
+        <li><a class="footer-link" href="#_">About</a></li>
+        <li><a class="footer-link" href="#_">Advertising</a></li>
+        <li><a class="footer-link" href="#_">Business</a></li>
+        <li><a class="footer-link" href="#_">How Search works</a></li>
+      </ul>
+      <ul class="footer-group">
+        <li><a class="footer-link" href="#_">Privacy</a></li>
+        <li><a class="footer-link" href="#_">Terms</a></li>
+        <li><a class="footer-link" href="#_">Settings</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,531 @@
+/* ==========================================================================
+   1. Custom Properties
+   ========================================================================== */
+:root {
+  --color-text: #202124;
+  --color-text-secondary: #5f6368; /* Meets WCAG AA >= 4.5:1 on white and #f2f2f2 */
+  --color-btn-text: #3c4043;
+  --color-icon-muted: #9aa0a6;
+  --color-bg: #ffffff;
+  --color-border: #dfe1e5;
+  --color-footer-border: #dadce0;
+  --color-btn-bg: #f8f9fa;
+  --color-btn-hover-border: #dadce0;
+  --color-link: #1a0dab;
+  --color-footer-bg: #f2f2f2;
+  --color-primary: #0b57d0;
+  --color-primary-hover: #0949b0;
+  --color-focus-ring: #0b57d0;
+  --color-hover-surface: rgb(60 64 67 / 8%);
+  --color-active-surface: rgb(60 64 67 / 14%);
+
+  --shadow-search: 0 1px 6px rgb(32 33 36 / 28%);
+  --shadow-btn: 0 1px 1px rgb(0 0 0 / 10%);
+  --shadow-primary: 0 1px 2px 0 rgb(66 133 244 / 30%), 0 1px 3px 1px rgb(66 133 244 / 15%);
+
+  --radius-pill: 24px;
+  --radius-btn: 4px;
+  --radius-signin: 18px;
+
+  --content-max-width: 584px;
+  --header-height: 60px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+
+  --font-family: arial, helvetica, sans-serif;
+  --target-size: 40px;
+}
+
+/* ==========================================================================
+   2. Reset & Base
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-family);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.visually-hidden {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   3. Layout: Header
+   ========================================================================== */
+.site-header {
+  min-height: var(--header-height);
+  padding: var(--space-2) var(--space-4) var(--space-2) var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-3);
+}
+
+.header-link {
+  font-size: 0.8125rem; /* 13px */
+  color: var(--color-text);
+  padding: var(--space-1) 2px;
+  line-height: 1.846;
+}
+
+.header-link:hover {
+  text-decoration: underline;
+}
+
+.apps-btn {
+  width: var(--target-size);
+  height: var(--target-size);
+  min-inline-size: var(--target-size);
+  min-block-size: var(--target-size);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease;
+}
+
+.apps-btn:hover {
+  background-color: var(--color-hover-surface);
+}
+
+.apps-btn:active {
+  background-color: var(--color-active-surface);
+}
+
+.apps-icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.sign-in-btn {
+  min-height: 36px;
+  padding: 9px 23px;
+  border-radius: var(--radius-signin);
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+  font-size: 0.875rem; /* 14px */
+  font-weight: 500;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sign-in-btn:hover {
+  background-color: var(--color-primary-hover);
+  box-shadow: var(--shadow-primary);
+}
+
+.sign-in-btn:active {
+  background-color: #083d96;
+}
+
+/* ==========================================================================
+   4. Layout: Main Content
+   ========================================================================== */
+.main-content {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* Optical vertical lift above exact geometric center without negative margins */
+  padding: var(--space-5) var(--space-5) clamp(40px, 12vh, 130px);
+}
+
+/* ==========================================================================
+   5. Logo
+   ========================================================================== */
+.logo-heading {
+  margin: 0 0 var(--space-7);
+  font-size: 1rem;
+  line-height: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.google-logo {
+  width: clamp(190px, 48vw, 272px);
+  height: auto;
+  display: block;
+}
+
+/* ==========================================================================
+   6. Search Bar
+   ========================================================================== */
+.search-section {
+  width: 100%;
+  max-width: var(--content-max-width);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.search-bar {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 10px 0 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-bg);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.search-bar:hover,
+.search-bar:focus-within {
+  border-color: transparent;
+  box-shadow: var(--shadow-search);
+}
+
+.search-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-icon-muted);
+  flex-shrink: 0;
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding: 0 var(--space-1);
+  border: 0;
+  background-color: transparent;
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 1rem; /* 16px prevents mobile Safari zoom */
+  line-height: 1.5;
+  outline: none;
+}
+
+/* Hide browser-native clear button inside search input */
+.search-input::-webkit-search-cancel-button,
+.search-input::-webkit-search-decoration {
+  appearance: none;
+}
+
+.search-tools {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.tool-btn {
+  width: var(--target-size);
+  height: var(--target-size);
+  min-inline-size: var(--target-size);
+  min-block-size: var(--target-size);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease;
+}
+
+.tool-btn:hover {
+  background-color: var(--color-hover-surface);
+}
+
+.tool-btn:active {
+  background-color: var(--color-active-surface);
+}
+
+.tool-icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+/* ==========================================================================
+   7. Action Buttons
+   ========================================================================== */
+.search-actions {
+  margin-top: 29px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.action-btn {
+  min-height: 36px;
+  padding: 0 var(--space-4);
+  border: 1px solid var(--color-btn-bg);
+  border-radius: var(--radius-btn);
+  background-color: var(--color-btn-bg);
+  color: var(--color-btn-text);
+  font-size: 0.875rem; /* 14px */
+  line-height: 1.5;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
+}
+
+.action-btn:hover {
+  border-color: var(--color-btn-hover-border);
+  box-shadow: var(--shadow-btn);
+  color: var(--color-text);
+}
+
+.action-btn:active {
+  border-color: #4285f4;
+}
+
+/* ==========================================================================
+   8. Language Bar
+   ========================================================================== */
+.language-bar {
+  margin-top: var(--space-7);
+  max-width: 100%;
+  font-size: 0.8125rem; /* 13px */
+  line-height: 2;
+  color: var(--color-text);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1) var(--space-2);
+  text-align: center;
+}
+
+.language-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1) 10px;
+}
+
+.language-list a {
+  color: var(--color-link);
+  padding: 2px;
+}
+
+.language-list a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   9. Footer
+   ========================================================================== */
+.site-footer {
+  background-color: var(--color-footer-bg);
+  color: var(--color-text-secondary);
+}
+
+.footer-region {
+  padding: 15px 30px;
+  border-bottom: 1px solid var(--color-footer-border);
+  font-size: 0.9375rem; /* 15px */
+}
+
+.footer-nav {
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: var(--space-6);
+}
+
+.footer-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  column-gap: var(--space-1);
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 15px;
+  font-size: 0.875rem; /* 14px */
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   10. Focus States & High Contrast
+   ========================================================================== */
+:where(a, button):focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+.search-bar:focus-within {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 1px;
+}
+
+@media (forced-colors: active) {
+  .search-bar:focus-within {
+    outline: 2px solid Highlight;
+  }
+}
+
+/* ==========================================================================
+   11. Responsive Breakpoints & Pointer Adaptation
+   ========================================================================== */
+@media (width <= 768px) {
+  .footer-nav {
+    justify-content: space-evenly;
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .footer-link {
+    padding: 10px 12px;
+  }
+}
+
+@media (width <= 480px) {
+  .site-header {
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .header-nav {
+    gap: var(--space-2);
+  }
+
+  .sign-in-btn {
+    padding: 9px 18px;
+  }
+
+  .main-content {
+    padding: var(--space-4) var(--space-4) var(--space-8);
+  }
+
+  .logo-heading {
+    margin-bottom: var(--space-6);
+  }
+
+  .search-bar {
+    padding: 0 6px 0 12px;
+    gap: var(--space-1);
+  }
+
+  .search-actions {
+    margin-top: var(--space-6);
+    gap: var(--space-2);
+  }
+
+  .footer-region {
+    padding: 12px 20px;
+  }
+
+  .footer-nav {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-1);
+    padding: var(--space-2) var(--space-3);
+  }
+}
+
+@media (pointer: coarse) {
+  :root {
+    --target-size: 44px;
+  }
+
+  .action-btn {
+    min-height: 44px;
+  }
+
+  .sign-in-btn {
+    min-height: 44px;
+  }
+}
+
+/* ==========================================================================
+   12. Reduced Motion
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
