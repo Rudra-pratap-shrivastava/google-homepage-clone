@@ -1,0 +1,11 @@
+{
+  "name": "google-homepage-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A responsive recreation of the Google Search homepage built using pure HTML5 and CSS3.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "npx --yes serve . -l 5500",
+    "start": "npx --yes serve . -l 5500"
+  }
+}

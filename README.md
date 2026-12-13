@@ -36,6 +36,7 @@ A responsive, static recreation of the Google Search (`google.com` / India regio
 - **HTML5** (semantic landmarks, accessible form labeling, `lang` attributes)
 - **CSS3** (custom properties, Flexbox, `clamp()`, media queries, transitions, `:focus-visible`, `:focus-within`)
 - **Inline SVG** (Google wordmark, 3×3 apps grid, search magnifying glass, microphone, and Google Lens icons)
+- **Optional Dev Server (`package.json`):** Contains only an `npm run dev` / `npm start` static-server shortcut (`npx --yes serve . -l 5500`); it is not part of the website and introduces zero project dependencies.
 
 ## Project Structure
 
@@ -58,6 +59,7 @@ google-homepage-clone/
 │   └── state-focus-button-1440x900.png
 ├── .gitignore
 ├── LICENSE
+├── package.json
 └── README.md
 ```
 
@@ -74,11 +76,12 @@ google-homepage-clone/
 
 ## How to Run
 
-No `npm install` or `npm run dev` is needed because this is a pure HTML/CSS project with no build tools.
+No `npm install` or build step is required because this is a pure HTML/CSS project with no build tools or dependencies.
 
-1. **Direct file open:** Double-click `index.html`, or run `start index.html` in Windows PowerShell / Command Prompt.
-2. **Optional (VS Code Live Server):** Right-click `index.html` and choose **Open with Live Server**.
-3. **Optional (Python HTTP server):** Run `python -m http.server 5500` in the project directory and open `http://localhost:5500`.
+1. **Direct file open (Recommended):** Double-click `index.html`, or run `start index.html` in Windows PowerShell / Command Prompt.
+2. **Optional (`npm run dev`):** Run `npm run dev` (needs Node.js; starts a local server at `http://localhost:5500`; the website itself still uses no JavaScript or npm packages).
+3. **Optional (VS Code Live Server):** Right-click `index.html` and choose **Open with Live Server**.
+4. **Optional (Python HTTP server):** Run `python -m http.server 5500` in the project directory and open `http://localhost:5500`.
 
 ## Design Decisions
 

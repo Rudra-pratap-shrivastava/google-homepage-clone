@@ -14,3 +14,7 @@ ehthumbs.db
 *.log
 *.tmp
 *.bak
+
+# Node (not used by the site; added as safety for optional dev-server shortcut)
+node_modules/
+package-lock.json
