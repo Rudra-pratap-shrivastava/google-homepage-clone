@@ -1,5 +1,7 @@
 # Google Homepage Clone
 
+**Live Demo:** [https://rudra-pratap-shrivastava.github.io/google-homepage-clone/](https://rudra-pratap-shrivastava.github.io/google-homepage-clone/)
+
 ## Project Overview
 
 A responsive, static recreation of the Google Search (`google.com` / India region) homepage UI built strictly with **HTML5** and **CSS3**.
@@ -61,8 +63,6 @@ google-homepage-clone/
 
 ## Getting Started
 
-No package installation, build step, or local server is required.
-
 1. Clone the repository:
    ```bash
    git clone https://github.com/Rudra-pratap-shrivastava/google-homepage-clone.git
@@ -71,7 +71,14 @@ No package installation, build step, or local server is required.
    ```bash
    cd google-homepage-clone
    ```
-3. Open `index.html` directly in any modern web browser.
+
+## How to Run
+
+No `npm install` or `npm run dev` is needed because this is a pure HTML/CSS project with no build tools.
+
+1. **Direct file open:** Double-click `index.html`, or run `start index.html` in Windows PowerShell / Command Prompt.
+2. **Optional (VS Code Live Server):** Right-click `index.html` and choose **Open with Live Server**.
+3. **Optional (Python HTTP server):** Run `python -m http.server 5500` in the project directory and open `http://localhost:5500`.
 
 ## Design Decisions
 
